@@ -2,7 +2,7 @@
 
 <img src="https://dubaothoitiett.com/wp-content/uploads/2026/03/hinh-nen-anime-dong.jpg" width="180">
 
-# 🌸 Kirari Mochito
+# 🌸 Kirari Mochi
 
 ### ✨ A Modern Discord Bot built with Discord.js v14
 
@@ -15,7 +15,7 @@
 
 ---
 
-# 🌸 What is Kirari Mochito?
+# 🌸 What is Kirari Mochi?
 
 Kirari Mochito is not just another Discord Bot.
 
